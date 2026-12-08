@@ -8,20 +8,27 @@
     <title>My Personal Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <!-- Boxicons -->
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <!-- HEADER -->
-
     <header class="header">
 
-        <a href="#home" class="logo">My Portfolio</a>
+        <a href="#home" class="logo">My <span>Portfolio</span></a>
+
+        <i class="bx bx-menu" id="menu-icon"></i>
 
         <nav class="navbar">
-            <a href="#home">Home</a>
+            <a href="#home" class="active">Home</a>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
             <a href="#services">Services</a>
@@ -29,38 +36,33 @@
         </nav>
 
     </header>
-H
-    <!-- HOME SECTION -->
 
+
+    <!-- HOME SECTION -->
     <section class="home" id="home">
 
         <div class="home-content">
 
-            <h3>Hello, I'm</h3>
+            <h3>Hello, It's Me</h3>
 
             <h1>LEAH RIZZA PION</h1>
 
-            <h3><span id="typing-text"></span></h3>
+            <h3>And I'm a <span id="typing-text"></span></h3>
 
             <p>
-                Welcome to my personal portfolio! Explore my journey,
-                skills, and passion for Information Technology.
-                I am always excited to learn, explore, and discover
-                new opportunities in the world of technology.
+                Welcome to my personal portfolio! I am passionate about
+                technology and interested in learning more about the
+                world of Information Technology.
             </p>
 
-            <div class="social-links">
+            <div class="social-media">
 
-                <a href="https://www.facebook.com/share/1CSpsQTrCP/?mibextid=wwXIfr"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   aria-label="Visit my Facebook">
-                    <i class='bx bxl-facebook'></i>
+                <a href="https://www.facebook.com/share/1Jf5WYKUaM/" target="_blank" aria-label="Facebook">
+                    <i class="bx bxl-facebook"></i>
                 </a>
 
-                <a href="mailto:Leahpion23@email.com"
-                   aria-label="Send me an email">
-                    <i class='bx bx-envelope'></i>
+                <a href="mailto:Leahpion23@email.com" aria-label="Email">
+                    <i class="bx bx-envelope"></i>
                 </a>
 
             </div>
@@ -70,177 +72,202 @@ H
         </div>
 
         <div class="home-img">
-            <img src="ley.jpg" alt="My Profile">
+            <img src="ley.jpg" alt="Leah Rizza Pion">
         </div>
 
     </section>
 
-    <!-- ABOUT SECTION -->
 
+    <!-- ABOUT SECTION -->
     <section class="about" id="about">
+
+        <div class="about-img">
+            <img src="ley.jpg" alt="About Me">
+        </div>
 
         <div class="about-content">
 
-            <h2>About <span>Me</span></h2>
+            <h2 class="heading">About <span>Me</span></h2>
 
-            <h3>Get to Know Me!</h3>
+            <h3>2nd Year College Student</h3>
 
             <p>
-                Hello! I'm Leah Rizza Pion, a 2nd-year college student
-                who enjoys learning new things and exploring technology.
+                Hello! My name is Leah Rizza Pion, and I am currently
+                a second-year college student with an interest in
+                Information Technology.
 
-                I am passionate about personal growth, creativity,
-                and discovering new skills. I believe that every
-                experience is an opportunity to learn and improve.
+                I may not be confident in my current skills, and I know
+                I still have a lot to improve. However, I genuinely enjoy
+                learning about technology and exploring new things.
+
+                I am willing to accept challenges, gain new knowledge,
+                and improve my abilities. I may not be an expert today,
+                but I am determined to keep learning and growing.
             </p>
+
+            <a href="#skills" class="btn">Explore My Skills</a>
 
         </div>
 
     </section>
+
 
     <!-- SKILLS SECTION -->
-
     <section class="skills" id="skills">
 
-        <div class="skills-content">
+        <h2 class="heading">My <span>Skills</span></h2>
 
-            <h2>My <span>Learning Journey</span></h2>
+        <p class="section-description">
+            These are some of the basic skills I am currently learning
+            and improving as an Information Technology student.
+        </p>
 
-            <h3>A Beginner in the World of IT</h3>
+        <div class="skills-container">
 
-            <p>
-                I may not be confident in my current skills, and I know
-                I still have a lot to improve. However, one thing I am
-                certain of is my passion and interest in the field of
-                Information Technology. I genuinely enjoy learning
-                about this field, and I am always willing to explore
-                new things, accept challenges, and gain more knowledge.
-                I may not be an expert today, but I am determined to
-                keep learning, growing, and becoming better every day.
-            </p>
+            <div class="skills-box">
+                <i class="bx bx-code-alt"></i>
+                <h3>HTML & CSS</h3>
+                <p>
+                    Learning how to create and design simple
+                    and responsive web pages.
+                </p>
+            </div>
+
+            <div class="skills-box">
+                <i class="bx bx-desktop"></i>
+                <h3>Computer Basics</h3>
+                <p>
+                    Familiar with basic computer operations
+                    and troubleshooting.
+                </p>
+            </div>
+
+            <div class="skills-box">
+                <i class="bx bx-file"></i>
+                <h3>Microsoft Office</h3>
+                <p>
+                    Basic knowledge of creating and formatting
+                    documents and presentations.
+                </p>
+            </div>
+
+            <div class="skills-box">
+                <i class="bx bx-brain"></i>
+                <h3>Willingness to Learn</h3>
+                <p>
+                    Always open to learning new skills and
+                    improving my knowledge.
+                </p>
+            </div>
 
         </div>
 
     </section>
+
 
     <!-- SERVICES SECTION -->
-
     <section class="services" id="services">
 
-        <div class="services-content">
+        <h2 class="heading">My <span>Services</span></h2>
 
-            <h2>My <span>Services</span></h2>
+        <div class="services-container">
 
-            <div class="services-container">
+            <div class="services-box">
+                <i class="bx bx-code-alt"></i>
+                <h3>Basic Web Design</h3>
+                <p>
+                    Creating simple web page layouts using
+                    HTML and CSS.
+                </p>
+            </div>
 
-                <div class="service-box">
-                    <i class='bx bx-code-alt'></i>
-                    <h3>Basic Web Design</h3>
-                    <p>
-                        Creating simple and beginner-friendly website
-                        layouts using HTML and CSS.
-                    </p>
-                </div>
+            <div class="services-box">
+                <i class="bx bx-desktop"></i>
+                <h3>Computer Troubleshooting</h3>
+                <p>
+                    Performing basic computer checks and
+                    troubleshooting common issues.
+                </p>
+            </div>
 
-                <div class="service-box">
-                    <i class='bx bx-desktop'></i>
-                    <h3>Computer Troubleshooting</h3>
-                    <p>
-                        Basic computer troubleshooting and assistance
-                        with common technical problems.
-                    </p>
-                </div>
+            <div class="services-box">
+                <i class="bx bx-file"></i>
+                <h3>Document Formatting</h3>
+                <p>
+                    Creating and organizing documents and
+                    presentations using Microsoft Office.
+                </p>
+            </div>
 
-                <div class="service-box">
-                    <i class='bx bx-file'></i>
-                    <h3>Document Formatting</h3>
-                    <p>
-                        Organizing and formatting documents for
-                        school and personal use.
-                    </p>
-                </div>
-
-                <div class="service-box">
-                    <i class='bx bx-book-open'></i>
-                    <h3>IT Learning Assistance</h3>
-                    <p>
-                        Sharing basic knowledge and helping beginners
-                        understand simple IT concepts.
-                    </p>
-                </div>
-
+            <div class="services-box">
+                <i class="bx bx-book-open"></i>
+                <h3>Continuous Learning</h3>
+                <p>
+                    Continuously exploring new technologies
+                    and improving my IT knowledge.
+                </p>
             </div>
 
         </div>
 
     </section>
+
 
     <!-- CONTACT SECTION -->
-
     <section class="contact" id="contact">
 
-        <div class="contact-content">
+        <h2 class="heading">Contact <span>Me</span></h2>
 
-            <h2>Contact <span>Me</span></h2>
+        <p class="section-description">
+            Feel free to reach out to me through the following contact details.
+        </p>
 
-            <p>
-                Feel free to contact me through the following details.
-                I would be happy to connect with you!
-            </p>
+        <div class="contact-container">
 
-            <div class="contact-info">
-
-                <!-- EMAIL -->
-
-                <div class="contact-box">
-                    <i class='bx bx-envelope'></i>
-                    <h3>Email Address</h3>
-
-                    <a href="mailto:Leahpion23@email.com">
-                        Leahpion23@email.com
-                    </a>
-                </div>
-
-                <!-- FACEBOOK -->
-
-                <div class="contact-box">
-                    <i class='bx bxl-facebook-circle'></i>
-                    <h3>Facebook</h3>
-
-                    <a href="https://www.facebook.com/share/1E1fjyAbDj/?mibextid=wwXIfr"
-                     target="_blank"
-                     rel="noopener noreferrer">
-                     Visit my Facebook
-                    </a>
-                </div>
-
-                <!-- PHONE NUMBER -->
-
-                <div class="contact-box">
-                    <i class='bx bx-phone'></i>
-                    <h3>Phone Number</h3>
-
-                    <a href="tel:09309575692">
-                        09309575692
-                    </a>
-                </div>
-
+            <div class="contact-box">
+                <i class="bx bx-envelope"></i>
+                <h3>Email</h3>
+                <a href="mailto:Leahpion23@email.com">
+                    Leahpion23@email.com
+                </a>
             </div>
 
-        </div>
+            <div class="contact-box">
+                <i class="bx bx-phone"></i>
+                <h3>Phone Number</h3>
+                <a href="tel:09309575692">
+                    09309575692
+                </a>
+            </div>
+
+            <div class="contact-box">
+           <i class="bx bxl-facebook-circle"></i>
+          <h3>Facebook</h3>
+          <a href="https://www.facebook.com/share/1Jf5WYKUaM/" target="_blank">
+         Visit my Facebook profile
+          </a>
+
+      </div>
 
     </section>
 
-    <!-- FOOTER -->
 
-    <footer>
-        <p>© 2026 Leah Rizza Pion. All Rights Reserved.</p>
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            Copyright &copy; 2026 Leah Rizza Pion.
+            All Rights Reserved.
+        </p>
+
+        <a href="#home" class="back-to-top">
+            <i class="bx bx-up-arrow-alt"></i>
+        </a>
+
     </footer>
 
-    <!-- JAVASCRIPT -->
 
     <script src="script.js"></script>
 
 </body>
-
 </html>
